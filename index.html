@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pinto's Hair Spa &amp; Salon — Luxury Meets Transformation | Barisadri</title>
+  <meta name="description"
+    content="Pinto's Hair Spa & Salon, Barisadri — premium hair cuts, keratin & smoothening, HydraFacial, skincare, bridal and glam. Book your transformation.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=Manrope:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ============ CURSOR GLOW + MAGNETIC DOT ============ -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- ============ LUXURY LOADER ============ -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <svg class="loader-mark" viewBox="0 0 120 120" width="90" height="90">
+        <circle cx="60" cy="60" r="52" class="loader-ring" />
+      </svg>
+      <div class="loader-word">
+        <span>P</span><span>I</span><span>N</span><span>T</span><span>O</span><span>'</span><span>S</span>
+      </div>
+      <div class="loader-sub">HAIR SPA &amp; SALON</div>
+      <div class="loader-bar"><span id="loaderProgress"></span></div>
+    </div>
+  </div>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="mainNav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">Pinto<span>'</span>s</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#services" data-hover="Services">Services</a>
+        <a href="#about" data-hover="Studio">Studio</a>
+        <a href="#gallery" data-hover="Gallery">Gallery</a>
+        <a href="#testimonials" data-hover="Reviews">Reviews</a>
+        <a href="#book" data-hover="Contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="https://wa.me/919799442726?text=Hi%20Pinto's%20Salon,%20I%20would%20like%20to%20book%20an%20appointment."
+          target="_blank" class="nav-phone">
+          <i class="fa-brands fa-whatsapp"></i> 97994 42726
+        </a>
+
+        <a href="#book" class="btn btn-gold btn-small magnetic">
+          <span>Book Now</span>
+        </a>
+
+        <button class="nav-burger" id="navBurger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#services">Services</a>
+    <a href="#about">Studio</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#book">Contact</a>
+    <a href="tel:9799442726" class="mobile-phone"><i class="fa-solid fa-phone"></i> 97994 42726</a>
+  </div>
+
+  <main>
+
+    <!-- ============ 1. HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1920&auto=format&fit=crop" alt=""
+          id="heroImg">
+        <div class="hero-overlay"></div>
+        <div class="hero-grain"></div>
+      </div>
+
+      <div class="floating-shape shape-1"></div>
+      <div class="floating-shape shape-2"></div>
+      <div class="floating-shape shape-3"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow reveal-up"><span class="eyebrow-line"></span>PINTO'S HAIR SPA &amp; SALON — BARISADRI</p>
+        <h1 class="hero-title">
+          <span class="line"><span class="word">Luxury</span></span>
+          <span class="line"><span class="word">Meets</span> <span class="word italic">Transformation</span></span>
+        </h1>
+        <p class="hero-sub reveal-up">Premium hair, skin &amp; beauty artistry — HydraFacial, Matrix colour, keratin
+          therapy and glam, crafted for the way you want to feel.</p>
+        <div class="hero-actions reveal-up">
+          <a href="#book" class="btn btn-gold magnetic"><span>Book Appointment</span></a>
+          <a href="#services" class="btn btn-ghost magnetic"><span>Explore Services</span></a>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <span>SCROLL</span>
+        <div class="scroll-line"><i></i></div>
+      </div>
+    </section>
+
+    <!-- marquee strip -->
+    <div class="marquee-strip">
+      <div class="marquee-track">
+        <span>Hair Spa</span><span>•</span><span>HydraFacial</span><span>•</span><span>Matrix
+          Colour</span><span>•</span><span>Keratin</span><span>•</span><span>Skincare</span><span>•</span><span>Bridal
+          Glam</span><span>•</span><span>face Art</span><span>•</span>
+        <span>Hair Spa</span><span>•</span><span>HydraFacial</span><span>•</span><span>Matrix
+          Colour</span><span>•</span><span>Keratin</span><span>•</span><span>Skincare</span><span>•</span><span>Bridal
+          Glam</span><span>•</span><span>face Art</span><span>•</span>
+      </div>
+    </div>
+
+    <!-- ============ 2. SERVICES ============ -->
+    <section class="services" id="services">
+      <div class="section-head">
+        <p class="eyebrow reveal-up"><span class="eyebrow-line"></span>THE MENU</p>
+        <h2 class="section-title reveal-up">Services, refined to<br>a <span class="italic">ritual.</span></h2>
+      </div>
+
+      <div class="services-grid">
+
+        <article class="service-card reveal-up" data-tilt>
+          <div class="service-img"><img
+              src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=800&auto=format&fit=crop"
+              alt="Hair Cut" loading="lazy"></div>
+          <div class="service-body">
+            <i class="fa-solid fa-scissors service-icon"></i>
+            <h3>Hair Cut</h3>
+            <p>Precision cuts sculpted to your face and lifestyle by senior stylists.</p>
+          </div>
+        </article>
+
+        <article class="service-card reveal-up" data-tilt>
+          <div class="service-img"><img
+              src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?q=80&w=800&auto=format&fit=crop"
+              alt="Hair Spa" loading="lazy"></div>
+          <div class="service-body">
+            <i class="fa-solid fa-spa service-icon"></i>
+            <h3>Hair Spa</h3>
+            <p>Deep nourishing rituals that restore shine, softness and strength.</p>
+          </div>
+        </article>
+
+        <article class="service-card reveal-up" data-tilt>
+          <div class="service-img"><img
+              src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?q=80&w=800&auto=format&fit=crop"
+              alt="Hair Colour" loading="lazy"></div>
+          <div class="service-body">
+            <i class="fa-solid fa-palette service-icon"></i>
+            <h3>Hair Colour</h3>
+            <p>Matrix-powered colour, balayage &amp; global tones built to last.</p>
+          </div>
+        </article>
+
+        <article class="service-card reveal-up" data-tilt>
+          <div class="service-img"><img
+              src="https://images.unsplash.com/photo-1560869713-7d0a29430803?q=80&w=800&auto=format&fit=crop"
+              alt="Hair Smoothening" loading="lazy"></div>
+          <div class="service-body">
+            <i class="fa-solid fa-wind service-icon"></i>
+            <h3>Smoothening</h3>
+            <p>Frizz-free, silk-finish smoothening for weeks of effortless hair.</p>
+          </div>
+        </article>
+
+        <article class="service-card reveal-up" data-tilt>
+          <div class="service-img"><img
+              src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?q=80&w=800&auto=format&fit=crop"
+              alt="Keratin" loading="lazy"></div>
+          <div class="service-body">
+            <i class="fa-solid fa-droplet service-icon"></i>
+            <h3>Keratin Therapy</h3>
+            <p>Protein-rich treatments that rebuild and armour every strand.</p>
+          </div>
+        </article>
+
+        <article class="service-card reveal-up" data-tilt>
+          <div class="service-img"><img src="https://i.postimg.cc/gJpyrmBQ/14284923813424293-(1).jpg" alt="HydraFacial"
+              loading="lazy"></div>
+          <div class="service-body">
+            <i class="fa-solid fa-sparkles service-icon"></i>
+            <h3>HydraFacial</h3>
+            <p>Medical-grade cleansing, extraction and hydration for a glass-skin glow.</p>
+          </div>
+        </article>
+
+        <article class="service-card reveal-up" data-tilt>
+          <div class="service-img"><img
+              src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=800&auto=format&fit=crop"
+              alt="Facial" loading="lazy"></div>
+          <div class="service-body">
+            <i class="fa-solid fa-face-smile service-icon"></i>
+            <h3>Facial &amp; Skincare</h3>
+            <p>Bespoke facials targeting brightening, anti-ageing and clarity.</p>
+          </div>
+        </article>
+
+        <article class="service-card reveal-up" data-tilt>
+          <div class="service-img"><img
+              src="https://i.postimg.cc/g2wpM6HV/Fond-de-teint-et-si-les-formules-de-pharmacie.jpg"
+              alt="face Art" loading="lazy"></div>
+          <div class="service-body">
+            <i class="fa-solid fa-pen-nib service-icon"></i>
+            <h3>face Art</h3>
+            <p>Custom fine-line and studio face work by resident artists.</p>
+          </div>
+        </article>
+
+        <article class="service-card reveal-up" data-tilt>
+          <div class="service-img"><img
+              src="https://images.unsplash.com/photo-1595475884562-073c30d45670?q=80&w=800&auto=format&fit=crop"
+              alt="Bridal Makeup" loading="lazy"></div>
+          <div class="service-body">
+            <i class="fa-solid fa-gem service-icon"></i>
+            <h3>Bridal Glam</h3>
+            <p>Full bridal styling &amp; makeup, from trial to the final walk.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- gold thread divider (signature element) -->
+    <div class="thread-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path id="threadPath" d="M0,60 C240,10 360,110 600,60 C840,10 960,110 1200,60 C1320,35 1380,70 1440,60" />
+      </svg>
+    </div>
+
+    <!-- ============ 3. WHY CHOOSE PINTO'S ============ -->
+    <section class="why" id="why">
+      <div class="section-head">
+        <p class="eyebrow reveal-up"><span class="eyebrow-line"></span>THE PINTO'S STANDARD</p>
+        <h2 class="section-title reveal-up">Why clients<br>choose <span class="italic">us.</span></h2>
+      </div>
+
+      <div class="why-row">
+        <div class="why-item reveal-up">
+          <div class="why-num">01</div>
+          <i class="fa-solid fa-certificate why-icon"></i>
+          <h3>Certified Professionals</h3>
+          <p>Trained &amp; certified stylists across cut, colour and skin.</p>
+        </div>
+        <div class="why-item reveal-up">
+          <div class="why-num">02</div>
+          <i class="fa-solid fa-flask why-icon"></i>
+          <h3>Premium Products</h3>
+          <p>Matrix &amp; medical-grade formulations, nothing generic.</p>
+        </div>
+        <div class="why-item reveal-up">
+          <div class="why-num">03</div>
+          <i class="fa-solid fa-champagne-glasses why-icon"></i>
+          <h3>Luxury Experience</h3>
+          <p>An unhurried, five-star studio atmosphere, every visit.</p>
+        </div>
+        <div class="why-item reveal-up">
+          <div class="why-num">04</div>
+          <i class="fa-solid fa-comments why-icon"></i>
+          <h3>Personal Consultation</h3>
+          <p>Every service begins with a one-on-one style consult.</p>
+        </div>
+        <div class="why-item reveal-up">
+          <div class="why-num">05</div>
+          <i class="fa-solid fa-bolt why-icon"></i>
+          <h3>Latest Equipment</h3>
+          <p>State-of-the-art tools for precision and safety.</p>
+        </div>
+        <div class="why-item reveal-up">
+          <div class="why-num">06</div>
+          <i class="fa-solid fa-heart why-icon"></i>
+          <h3>1000+ Happy Clients</h3>
+          <p>A growing family of clients who return, and refer.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. ABOUT ============ -->
+    <section class="about" id="about">
+      <div class="about-grid">
+        <div class="about-img reveal-up">
+          <img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?q=80&w=1200&auto=format&fit=crop"
+            alt="Inside Pinto's Hair Spa & Salon" loading="lazy">
+          <div class="about-img-frame"></div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow reveal-up"><span class="eyebrow-line"></span>OUR STORY</p>
+          <h2 class="section-title reveal-up">Where your skin<br>meets <span class="italic">luxury.</span></h2>
+          <p class="reveal-up">Pinto's Hair Spa &amp; Salon was built on a simple belief — that every client deserves a
+            studio-grade experience, not a quick service. From our first chair in Barisadri to a name trusted by over
+            1,700 followers, we've grown one transformation at a time.</p>
+          <p class="reveal-up">Today, Pinto's is home to certified hair artists, skin specialists and face craftsmen
+            working under one roof — Matrix colour, HydraFacial technology, and a philosophy we live by: glow, refresh,
+            repeat.</p>
+          <div class="about-stats reveal-up">
+            <div><strong>10+</strong><span>Years of Craft</span></div>
+            <div><strong>531</strong><span>Instagram Stories Told</span></div>
+            <div><strong>1,703</strong><span>Followers &amp; Growing</span></div>
+          </div>
+          <a href="#book" class="btn btn-outline-gold magnetic"><span>Reserve Your Chair</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. GALLERY ============ -->
+    <section class="gallery" id="gallery">
+      <div class="section-head">
+        <p class="eyebrow reveal-up"><span class="eyebrow-line"></span>PORTFOLIO</p>
+        <h2 class="section-title reveal-up">Recent <span class="italic">work.</span></h2>
+      </div>
+
+      <div class="masonry" id="masonryGrid">
+        <div class="masonry-item tall"
+          data-full="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1400&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=700&auto=format&fit=crop"
+            alt="Hair styling" loading="lazy">
+          <div class="masonry-overlay"><i class="fa-solid fa-expand"></i></div>
+        </div>
+        <div class="masonry-item"
+          data-full="https://images.unsplash.com/photo-1522337660859-02fbefca4702?q=80&w=1400&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?q=80&w=700&auto=format&fit=crop"
+            alt="Hair wash" loading="lazy">
+          <div class="masonry-overlay"><i class="fa-solid fa-expand"></i></div>
+        </div>
+        <div class="masonry-item"
+          data-full="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?q=80&w=1400&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?q=80&w=700&auto=format&fit=crop"
+            alt="Hair colour" loading="lazy">
+          <div class="masonry-overlay"><i class="fa-solid fa-expand"></i></div>
+        </div>
+        <div class="masonry-item tall"
+          data-full="https://i.postimg.cc/kg2KMf77/skin-cosmetology.jpg">
+          <img src="https://i.postimg.cc/kg2KMf77/skin-cosmetology.jpg"
+            alt="Facial treatment" loading="lazy">
+          <div class="masonry-overlay"><i class="fa-solid fa-expand"></i></div>
+        </div>
+        <div class="masonry-item"
+          data-full="https://images.unsplash.com/photo-1595475884562-073c30d45670?q=80&w=1400&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1595475884562-073c30d45670?q=80&w=700&auto=format&fit=crop"
+            alt="Bridal glam" loading="lazy">
+          <div class="masonry-overlay"><i class="fa-solid fa-expand"></i></div>
+        </div>
+        <div class="masonry-item"
+          data-full="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?q=80&w=1400&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?q=80&w=700&auto=format&fit=crop"
+            alt="face work" loading="lazy">
+          <div class="masonry-overlay"><i class="fa-solid fa-expand"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightboxClose"><i class="fa-solid fa-xmark"></i></button>
+      <img src="" alt="" id="lightboxImg">
+    </div>
+
+    <!-- ============ 6. TRANSFORMATION SLIDER ============ -->
+    <section class="transform" id="transform">
+      <div class="section-head">
+        <p class="eyebrow reveal-up"><span class="eyebrow-line"></span>THE PROOF</p>
+        <h2 class="section-title reveal-up">Hair <span class="italic">transformation.</span></h2>
+      </div>
+
+      <div class="ba-slider reveal-up" id="baSlider">
+        <div class="ba-before">
+          <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?q=80&w=1200&auto=format&fit=crop"
+            alt="Before transformation">
+          <span class="ba-tag ba-tag-before">Before</span>
+        </div>
+        <div class="ba-after" id="baAfter">
+          <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?q=80&w=1200&auto=format&fit=crop"
+            alt="After transformation">
+          <span class="ba-tag ba-tag-after">After</span>
+        </div>
+        <div class="ba-handle" id="baHandle">
+          <div class="ba-handle-line"></div>
+          <div class="ba-handle-circle"><i class="fa-solid fa-arrows-left-right"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. VIDEO / REELS SECTION ============ -->
+    <section class="reels" id="reels">
+      <div class="section-head">
+        <p class="eyebrow reveal-up"><span class="eyebrow-line"></span>IN MOTION</p>
+        <h2 class="section-title reveal-up">Behind the <span class="italic">chair.</span></h2>
+      </div>
+
+      <div class="reels-row">
+        <div class="reel-card reveal-up">
+          <video class="reel-video" autoplay muted loop playsinline
+            data-poster="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=700&auto=format&fit=crop"
+            poster="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=700&auto=format&fit=crop">
+            <source
+              src="https://assets.mixkit.co/videos/preview/mixkit-hairdresser-combing-a-womans-hair-42816-large.mp4"
+              type="video/mp4">
+          </video>
+          <div class="reel-info"><i class="fa-brands fa-instagram"></i> Hair Cut Reel</div>
+        </div>
+        <div class="reel-card reveal-up">
+          <video class="reel-video" autoplay muted loop playsinline
+            data-poster="https://images.unsplash.com/photo-1522337660859-02fbefca4702?q=80&w=700&auto=format&fit=crop"
+            poster="https://images.unsplash.com/photo-1522337660859-02fbefca4702?q=80&w=700&auto=format&fit=crop">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-washing-hair-in-a-hair-salon-42815-large.mp4"
+              type="video/mp4">
+          </video>
+          <div class="reel-info"><i class="fa-brands fa-instagram"></i> Hair Spa Ritual</div>
+        </div>
+        <div class="reel-card reveal-up">
+          <video class="reel-video" autoplay muted loop playsinline
+            data-poster="https://i.postimg.cc/YCvY2btC/72690981482221937.jpg"
+            poster="https://i.postimg.cc/YCvY2btC/72690981482221937.jpg">
+            <source
+              src="https://assets.mixkit.co/videos/preview/mixkit-a-woman-getting-a-facial-treatment-3767-large.mp4"
+              type="video/mp4">
+          </video>
+          <div class="reel-info"><i class="fa-brands fa-instagram"></i> HydraFacial Glow</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8. STATISTICS ============ -->
+    <section class="stats" id="stats">
+      <div class="stats-bg"></div>
+      <div class="stats-grid">
+        <div class="stat-item reveal-up">
+          <div class="stat-number" data-count="1703">0</div>
+          <span class="stat-plus">+</span>
+          <p>Instagram Followers</p>
+        </div>
+        <div class="stat-item reveal-up">
+          <div class="stat-number" data-count="500">0</div>
+          <span class="stat-plus">+</span>
+          <p>Hair Transformations</p>
+        </div>
+        <div class="stat-item reveal-up">
+          <div class="stat-number" data-count="1000">0</div>
+          <span class="stat-plus">+</span>
+          <p>Happy Clients</p>
+        </div>
+        <div class="stat-item reveal-up">
+          <div class="stat-number" data-count="10">0</div>
+          <span class="stat-plus">+</span>
+          <p>Years Experience</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 9. TESTIMONIALS ============ -->
+    <section class="testimonials" id="testimonials">
+      <div class="section-head">
+        <p class="eyebrow reveal-up"><span class="eyebrow-line"></span>CLIENT WORDS</p>
+        <h2 class="section-title reveal-up">Loved by <span class="italic">Barisadri.</span></h2>
+      </div>
+
+      <div class="swiper testi-swiper reveal-up">
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide">
+            <div class="testi-card">
+              <div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                  class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p>"My keratin treatment at Pinto's left my hair smoother than I imagined. The consultation before the
+                service made all the difference."</p>
+              <div class="testi-user"><span class="testi-avatar">A</span>
+                <div><strong>Aarushi Sharma</strong><small>Hair Smoothening</small></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="testi-card">
+              <div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                  class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p>"The HydraFacial was so relaxing and my skin genuinely glowed for a week after. This is the most
+                premium salon in Barisadri, hands down."</p>
+              <div class="testi-user"><span class="testi-avatar">R</span>
+                <div><strong>Riya Kapoor</strong><small>HydraFacial</small></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="testi-card">
+              <div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                  class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p>"Got my bridal trial done here and it was flawless. The team understood exactly what I wanted, down to
+                the last detail."</p>
+              <div class="testi-user"><span class="testi-avatar">S</span>
+                <div><strong>Simran Rathore</strong><small>Bridal Glam</small></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="testi-card">
+              <div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                  class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p>"Matrix colour, done right. Zero damage and the tone stayed rich for months. My go-to salon now."</p>
+              <div class="testi-user"><span class="testi-avatar">P</span>
+                <div><strong>Priya Choudhary</strong><small>Hair Colour</small></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+
+    <!-- ============ 10. BOOK APPOINTMENT ============ -->
+    <section class="book" id="book">
+      <div class="book-grid">
+        <div class="book-copy">
+          <p class="eyebrow reveal-up"><span class="eyebrow-line"></span>RESERVE YOUR CHAIR</p>
+          <h2 class="section-title reveal-up">Begin your <span class="italic">transformation.</span></h2>
+          <p class="reveal-up">Tell us what you're dreaming of, and our team will confirm your slot within the day.
+            Walk-ins welcome, appointments preferred.</p>
+          <div class="book-contact reveal-up">
+            <a href="tel:9799442726"><i class="fa-solid fa-phone"></i> 97994 42726</a>
+            <a href="https://instagram.com/pintos_hairsalon_barisadri" target="_blank" rel="noopener"><i
+                class="fa-brands fa-instagram"></i> @pintos_hairsalon_barisadri</a>
+          </div>
+        </div>
+
+        <form class="book-form reveal-up" id="bookForm">
+          <div class="form-row">
+            <label>Full Name
+              <input type="text" name="name" placeholder="Your name" required>
+            </label>
+            <label>Phone Number
+              <input type="tel" name="phone" placeholder="98765 43210" required>
+            </label>
+          </div>
+          <div class="form-row">
+            <label>Service
+              <select name="service" required>
+                <option value="" disabled selected>Choose a service</option>
+                <option>Hair Cut</option>
+                <option>Hair Spa</option>
+                <option>Hair Colour</option>
+                <option>Smoothening</option>
+                <option>Keratin Therapy</option>
+                <option>HydraFacial</option>
+                <option>Facial &amp; Skincare</option>
+                <option>Face Art</option>
+                <option>Bridal Glam</option>
+              </select>
+            </label>
+            <label>Preferred Date
+              <input type="date" name="date" required>
+            </label>
+          </div>
+          <label>Message
+            <textarea name="message" rows="3" placeholder="Tell us anything we should know..."></textarea>
+          </label>
+          <button type="submit" class="btn btn-gold btn-full magnetic"><span>Confirm Appointment</span></button>
+          <p class="form-success" id="formSuccess">Thank you — we'll call you shortly to confirm your slot. ✦</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ 11. MAP ============ -->
+    <section class="map-section" id="visit">
+      <div class="section-head">
+        <p class="eyebrow reveal-up"><span class="eyebrow-line"></span>FIND US</p>
+        <h2 class="section-title reveal-up">Visit the <span class="italic">studio.</span></h2>
+      </div>
+      <div class="map-frame reveal-up">
+        <iframe src="https://www.google.com/maps?q=Barisadri,Rajasthan&output=embed" width="100%" height="100%"
+          style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          title="Pinto's Hair Spa & Salon Location"></iframe>
+        <div class="map-card">
+          <h4>Pinto's Hair Spa &amp; Salon</h4>
+          <p><i class="fa-solid fa-location-dot"></i> Barisadri, Rajasthan</p>
+          <p><i class="fa-solid fa-phone"></i> 97994 42726</p>
+          <a href="https://www.google.com/maps?q=Barisadri,Rajasthan" target="_blank" rel="noopener"
+            class="btn btn-outline-gold btn-small magnetic"><span>Get Directions</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 12. INSTAGRAM FEED ============ -->
+    <section class="insta-feed" id="instafeed">
+      <div class="section-head">
+        <p class="eyebrow reveal-up"><span class="eyebrow-line"></span>@PINTOS_HAIRSALON_BARISADRI</p>
+        <h2 class="section-title reveal-up">Follow the <span class="italic">glow.</span></h2>
+      </div>
+      <div class="insta-grid">
+        <a class="insta-item reveal-up" href="https://instagram.com/pintos_hairsalon_barisadri" target="_blank"
+          rel="noopener"><img
+            src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=500&auto=format&fit=crop"
+            alt="Instagram post" loading="lazy"><span><i class="fa-brands fa-instagram"></i></span></a>
+        <a class="insta-item reveal-up" href="https://instagram.com/pintos_hairsalon_barisadri" target="_blank"
+          rel="noopener"><img
+            src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?q=80&w=500&auto=format&fit=crop"
+            alt="Instagram post" loading="lazy"><span><i class="fa-brands fa-instagram"></i></span></a>
+        <a class="insta-item reveal-up" href="https://instagram.com/pintos_hairsalon_barisadri" target="_blank"
+          rel="noopener"><img
+            src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?q=80&w=500&auto=format&fit=crop"
+            alt="Instagram post" loading="lazy"><span><i class="fa-brands fa-instagram"></i></span></a>
+        <a class="insta-item reveal-up" href="https://instagram.com/pintos_hairsalon_barisadri" target="_blank"
+          rel="noopener"><img
+            src="https://images.unsplash.com/photo-1616394158624-a7015b5f4e0f?q=80&w=500&auto=format&fit=crop"
+            alt="Instagram post" loading="lazy"><span><i class="fa-brands fa-instagram"></i></span></a>
+        <a class="insta-item reveal-up" href="https://instagram.com/pintos_hairsalon_barisadri" target="_blank"
+          rel="noopener"><img
+            src="https://images.unsplash.com/photo-1595475884562-073c30d45670?q=80&w=500&auto=format&fit=crop"
+            alt="Instagram post" loading="lazy"><span><i class="fa-brands fa-instagram"></i></span></a>
+        <a class="insta-item reveal-up" href="https://instagram.com/pintos_hairsalon_barisadri" target="_blank"
+          rel="noopener"><img
+            src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?q=80&w=500&auto=format&fit=crop"
+            alt="Instagram post" loading="lazy"><span><i class="fa-brands fa-instagram"></i></span></a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo footer-logo">Pinto<span>'</span>s</a>
+        <p>Where your skin meets luxury. HydraFacial • Skincare • Glam — glow, refresh, repeat, at our Barisadri studio.
+        </p>
+        <div class="footer-social">
+          <a href="https://instagram.com/pintos_hairsalon_barisadri" target="_blank" rel="noopener"
+            aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://threads.net/@pintos_hairsalon_barisadri" target="_blank" rel="noopener"
+            aria-label="Threads"><i class="fa-brands fa-threads"></i></a>
+          <a href="https://wa.me/919799442726?text=Hi%20Pinto's%20Salon,%20I%20would%20like%20to%20book%20an%20appointment."
+            target="_blank" rel="noopener" aria-label="WhatsApp">
+            <i class="fa-solid fa-phone"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Working Hours</h4>
+        <p>Mon – Sat: 10:00 AM – 8:30 PM</p>
+        <p>Sunday: 11:00 AM – 6:00 PM</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#services">Services</a>
+        <a href="#about">Studio</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#book">Book Appointment</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p><i class="fa-solid fa-phone"></i> 97994 42726</p>
+        <p><i class="fa-solid fa-location-dot"></i> Barisadri, Rajasthan</p>
+        <p><i class="fa-brands fa-instagram"></i> @pintos_hairsalon_barisadri</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Pinto's Hair Spa &amp; Salon. All rights reserved.</p>
+      <p class="footer-credit">Crafted with precision.</p>
+    </div>
+  </footer>
+
+  <!-- ============ SCRIPTS ============ -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
